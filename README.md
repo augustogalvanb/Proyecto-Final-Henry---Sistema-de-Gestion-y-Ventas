@@ -19,8 +19,7 @@ El sistema permite a los administradores:
 - 📦 Controlar inventario y stock de productos
 - 💰 Registrar y consultar ventas con actualización automática de inventario
 - 💳 Manejar suscripciones con diferentes planes de pago
-- 👥 Administrar usuarios con diferentes roles y permisos
-- 📊 Visualizar estadísticas y métricas de negocio
+- 👥 Administrar usuarios vendedores
 
 ## 🏗️ Arquitectura del Proyecto
 
@@ -52,7 +51,6 @@ Este proyecto está dividido en dos aplicaciones principales:
 ## 🚀 Características Principales
 
 ### Para Administradores
-- ✅ Dashboard centralizado con métricas en tiempo real
 - ✅ Creación y gestión de múltiples sucursales
 - ✅ Asignación de productos y stock por tienda
 - ✅ Control de usuarios vendedores
@@ -200,23 +198,12 @@ http://localhost:3000/api
 - Encriptación de contraseñas con bcrypt
 - Variables de entorno para secretos
 
-## 🚀 Despliegue
-
-El proyecto está preparado para ser desplegado en:
-- **Backend:** Render, Railway, AWS, etc.
-- **Frontend:** Vercel, Netlify, etc.
-- **Base de datos:** PostgreSQL en la nube (Neon, Supabase, etc.)
-
 ## 📬 Contacto
 
-Si tienes preguntas o quieres colaborar:
+Si tenés preguntas:
 - **Email:** proyectohenry6@gmail.com
 - **GitHub:** [Proyecto-Henry](https://github.com/Proyecto-Henry)
 
 ## 📄 Licencia
 
 Este proyecto fue desarrollado con fines educativos como parte del Bootcamp Henry.
-
----
-
-⭐ Si te gusta este proyecto, no olvides darle una estrella en GitHub!
