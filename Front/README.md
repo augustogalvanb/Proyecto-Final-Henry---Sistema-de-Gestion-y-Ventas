@@ -17,17 +17,15 @@ Este es el frontend de SafeStock, una aplicación SaaS que proporciona una inter
 #### 👑 SuperAdmin
 - Dashboard con control total del sistema
 - Gestión de administradores
-- Visualización de todas las sucursales y ventas
-- Acceso a métricas globales del sistema
 
 #### 👨‍💼 Administrador
-- Dashboard personalizado con métricas de sus sucursales
+- Dashboard
 - Creación y gestión de sucursales
 - Administración de productos y stock por tienda
 - Asignación de usuarios vendedores
 - Gestión de suscripciones (planes, cambios, cancelaciones)
 - Visualización de historial de ventas
-- Carga de imágenes de perfil y tiendas
+- Carga de imagen de perfil
 
 #### 🛒 Vendedor
 - Acceso al inventario de su sucursal asignada
@@ -46,7 +44,6 @@ Este es el frontend de SafeStock, una aplicación SaaS que proporciona una inter
 - ✅ **Notificaciones:** Toast notifications con Sonner
 - ✅ **Animaciones fluidas:** Framer Motion para transiciones
 - ✅ **Validación de formularios:** React Hook Form con validaciones
-- ✅ **Modo oscuro:** Soporte para tema claro/oscuro
 - ✅ **SEO optimizado:** Metadata y Open Graph tags
 
 ## 🛠️ Stack Tecnológico
@@ -281,7 +278,6 @@ export default function AdminPage() {
 
 - **TailwindCSS:** Framework principal de estilos
 - **HeroUI:** Componentes UI pre-diseñados y personalizables
-- **Modo Oscuro:** Configurado en `tailwind.config.ts`
 - **Paleta de Colores:**
   - Primary: `#3066BE` (Azul SafeStock)
   - Secondary: `#3c3744` (Gris oscuro)
@@ -332,14 +328,6 @@ Utiliza breakpoints de TailwindCSS: `sm:`, `md:`, `lg:`, `xl:`, `2xl:`
 - Notificaciones toast informativas
 - Animaciones suaves con Framer Motion
 
-## 🐛 Debugging
-
-Para depurar la aplicación:
-
-1. Abrir DevTools del navegador
-2. La store de Zustand tiene integración con Redux DevTools
-3. Logs de servidor en la terminal donde corre `npm run dev`
-
 ## 🚀 Deployment
 
 ### Vercel (Recomendado)
@@ -355,14 +343,6 @@ La aplicación puede desplegarse en cualquier plataforma que soporte Next.js:
 - AWS Amplify
 - Railway
 - Render
-
-## 🤝 Contribuciones
-
-Este proyecto es parte de un portfolio educativo. Si encuentras bugs o tienes sugerencias:
-
-1. Abre un issue en GitHub
-2. Describe el problema o sugerencia
-3. Si es posible, proporciona capturas de pantalla
 
 ## 📞 Contacto
 
