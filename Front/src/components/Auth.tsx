@@ -130,7 +130,7 @@ const SlideLoginForm: React.FC = () => {
     <main className="bg-white min-h-screen flex flex-col items-center justify-center px-4 py-6">
       <div className="flex flex-col mt-4 items-center gap-2">
         <button
-          onClick={() => signIn()}
+          onClick={() => signIn("google")}
           className="flex items-center gap-3 bg-white px-6 py-2 rounded-lg shadow-md hover:shadow-lg transition-all"
         >
           <Image
